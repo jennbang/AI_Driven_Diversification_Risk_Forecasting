@@ -19,7 +19,7 @@ This research explores a Transformer-based framework for forecasting diversifica
 
 ## Project Files
 
-- [Research Paper (PDF)](Research_Paper.pdf)
+- [Research Paper (PDF)](AI_Driven_Diversification_Risk_Forecasting-v1.pdf)
 - [Python Implementation (Jupyter Notebook)](ETF_Allocation.ipynb)
 
 ## Technologies
